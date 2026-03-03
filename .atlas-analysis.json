@@ -1,0 +1,112 @@
+{
+  "projectType": "saas",
+  "projectName": "WalletWake",
+  "projectDescription": "A chat-driven impulse buy intervention app that shows you the real cost of purchases through AI-generated funerals, eulogies, and a 48-hour cooling-off period.",
+  "theme": "almond",
+  "primaryColor": "#D4A574",
+  "lightColor": "#EDE7DE",
+  "darkColor": "#C87A5A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/chat-interface",
+              "features/funeral-mode",
+              "features/generative-components",
+              "features/alternatives-carousel"
+            ]
+          },
+          {
+            "group": "How It Works",
+            "pages": [
+              "how-it-works/architecture",
+              "how-it-works/tambo-integration",
+              "how-it-works/ai-components"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/installation",
+              "development/configuration",
+              "development/running-locally",
+              "development/customization"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Components",
+            "pages": [
+              "api/components/funeral-ticket",
+              "api/components/roast-receipt",
+              "api/components/spending-insight",
+              "api/components/impulse-score",
+              "api/components/alternative-suggestion"
+            ]
+          },
+          {
+            "group": "Tools",
+            "pages": [
+              "api/tools/calculate-real-cost",
+              "api/tools/search-products"
+            ]
+          },
+          {
+            "group": "Hooks",
+            "pages": [
+              "api/hooks/use-impulse-store",
+              "api/hooks/use-alternatives"
+            ]
+          },
+          {
+            "group": "API Routes",
+            "pages": [
+              "api/routes/generate-image",
+              "api/routes/instant-eulogy",
+              "api/routes/ebay-search"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Fully chat-driven interface using Tambo Generative UI",
+    "5 generative components (funeral ticket, roast receipt, spending insight, impulse score, alternatives)",
+    "48-hour intervention period with funeral view",
+    "AI-generated gloomy product images via Google Gemini",
+    "Spoken eulogies via ElevenLabs text-to-speech",
+    "Real-world cost conversions (ramen, coffee, work hours, Netflix months)",
+    "GSAP-animated alternatives carousel",
+    "Context-aware witty AI agent personality"
+  ],
+  "publicApiSurface": [
+    "FuneralTicket component",
+    "RoastReceipt component",
+    "SpendingInsight component",
+    "ImpulseScore component",
+    "AlternativeSuggestion component",
+    "calculate_real_cost tool",
+    "search_products tool",
+    "useImpulseStore hook",
+    "useAlternatives hook",
+    "/api/generate-image endpoint",
+    "/api/instant-eulogy endpoint",
+    "/api/ebay/search endpoint"
+  ]
+}
